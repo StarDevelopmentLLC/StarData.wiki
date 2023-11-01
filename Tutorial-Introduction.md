@@ -1,4 +1,3 @@
-# Tutorial Introduction
 On this page, you will find what this tutorial will be using, however, most things are a drop-in replacement with little to no changes required from the library.  
 The library supports SQLite, H2, Postgres and MySQL directly.  
 The dependency shades and relocates the driver needed for that database type based on what the library supports.  
