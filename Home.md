@@ -21,4 +21,4 @@ If you wish to use any of the utilities in StarLib, please ensure that you add t
 
 For some reason, I can't get this library to properly use the shaded StarLib classes for internal use, so you must add StarLib as a dependency. The lastest version should work just fine.  
 
-Continue to the tutorial by going to the "Tutorial Introduction" Page
+Continue to the tutorial by going to the "[Tutorial Introduction](https://github.com/StarDevelopmentLLC/StarData/wiki/Tutorial-Introduction)" Page
