@@ -1,4 +1,3 @@
-# Getting Started
 Now that we are past the introduction and the basic information stages, we can get right into the code and start doing things with the databases.  
 When we make changes to the structure, the tables have to be removed and regenerated. As I mentioned before, there are plans to make it so that the library detects changes to class structure in the future, but this is not an easy system to make, and I am unsure on how I want to handle this system at this time. If you know your way around SQL Queries, you can make the changes to the tables yourself, and I recommend doing this if you are deploying this in a production environment.  
 For the sake of this tutorial, when I make changes to the structure, I will be dropping the tables and letting things be regenerated.  
