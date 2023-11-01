@@ -18,6 +18,7 @@ Why just Male and Female? Because it is easy to code with these and I don't want
 
 ## Person Class
 The first class that we are going to create is a class called `Person`, which will be our basis for this example model.  
+This library supports all primitive java types, String and UUID along with special handling of the `Value` class from StarLib. This functionality can be extended in two ways, but both of those are covered later.  
 ### Fields
 ```java
 protected long id;
@@ -84,4 +85,6 @@ Lets go through this code:
 I plan on changing this so that if you register a database after the setup method, it will set up the database still. This is not implemented yet.  
 
 If we run this, we get the following table structure in phpMyAdmin, this table has the name `person`:  
-![Image](https://gyazo.com/fe0c38a3648d4884d4a1c2cf468b3863)
+![Image](https://gyazo.com/b6db0cc4d8211659bd7f81c7c9c50867.png)  
+
+By default, with no other specification, the library will use the lowercase name of the class as the table name, and the lowercase names of the fields for the column names. This behavior can be overridden, please see "Customizing Tables" to do more, that is also the next part of this Tutorial. 
