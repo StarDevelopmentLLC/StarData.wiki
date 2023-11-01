@@ -91,4 +91,5 @@ I plan on changing this so that if you register a database after the setup metho
 If we run this, we get the following table structure in phpMyAdmin, this table has the name `person`:  
 ![Image](https://gyazo.com/b6db0cc4d8211659bd7f81c7c9c50867.png)  
 
-By default, with no other specification, the library will use the lowercase name of the class as the table name, and the lowercase names of the fields for the column names. This behavior can be overridden, please see "Customizing Tables" to do more, that is also the next part of this Tutorial. 
+By default, with no other specification, the library will use the lowercase name of the class as the table name, and the lowercase names of the fields for the column names. This behavior can be overridden, please see "[Customizing Tables with Annotations](https://github.com/StarDevelopmentLLC/StarData/wiki/Customizing-Tables-with-Annotations)" to do more, that is also the next part of this Tutorial.  
+When you are done, continue to the "Saving and Loading Objects" page to continue this tutorial. 
