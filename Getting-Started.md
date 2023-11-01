@@ -87,6 +87,7 @@ Lets go through this code:
 `registry.register(database);` just registers the database with the registry to get all benefits and required things that a database needs.  
 `registry.setup();` is the method called after all classes are registered to the databases and all databases are registered to the registry.  
 I plan on changing this so that if you register a database after the setup method, it will set up the database still. This is not implemented yet.  
+Do keep in mind that if a table already exists with the name, it will ignore it and move on. It will recreate the table if it no longer exists when the `setup()` method is called though. 
 
 If we run this, we get the following table structure in phpMyAdmin, this table has the name `person`:  
 ![Image](https://gyazo.com/b6db0cc4d8211659bd7f81c7c9c50867.png)  
