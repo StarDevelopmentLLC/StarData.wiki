@@ -1,4 +1,3 @@
-# Customizing Tables with Annotations
 _General Note: I plan on adding some more annotations that do the same things as some of the other ones that you have to provide arguments for. Keep an eye on the release notes. The existing annotations are here to stay though._ 
 
 ## Customizing the Table
