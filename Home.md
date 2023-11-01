@@ -19,4 +19,4 @@ Replace {MODULE} with your chosen MySQL Type or the api module to compile agains
 Replace {VERSION} with the module version. Go here: https://www.jitpack.io/#StarDevelopmentLLC/StarData/ and click on "Get It" on the version you want, then you can select the "Subproject" to get a copy/paste link, doing this can also get you the Maven stuff for it.  
 If you wish to use any of the utilities in StarLib, please ensure that you add that as a dependency as well. StarData shades and relocates what it needs from StarLib and is not available to dependent projects.  
 
-Continue to the tutorial by going to the "Getting Started" Page
+Continue to the tutorial by going to the "Tutorial Introduction" Page
