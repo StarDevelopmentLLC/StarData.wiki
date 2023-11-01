@@ -28,4 +28,4 @@ The entirety of the code in the tutorial is within a package in a "Test" project
 Throughout this tutorial I will be using Gyazo and GitHub Gist to share things about the tutorial and to demonstrate things. Gyazo will be embedded as an Image and Gists will be pasted as a link. Please do not just copy things that you don't understand, and I encourage you to make your own model following this tutorial to help you better understand the concepts.  
 Not all code will be directly shared and will just use placeholders to help with readability of the tutorial and to help combat people just copy and pasting things without understanding what is being shown and taught. 
 
-To continue, please go to "Getting Started" Page
+To continue, please go to "[Getting Started](https://github.com/StarDevelopmentLLC/StarData/wiki/Getting-Started)" Page
