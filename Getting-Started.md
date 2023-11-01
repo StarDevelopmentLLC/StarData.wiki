@@ -29,6 +29,10 @@ protected int age;
 protected float weight;
 protected float height; 
 ```  
+We absolutely need a field for the Primary Key. You can do this in multiple ways:  
+* Have a field named `id` that is either of `int` or `long`. When doing this way, you don't need to do anything else, the library will automatically use that field as the Primary Key and set it as an Auto-Increment. Currently, there is no way to disable this, but this will be for the future. 
+* Use the `@PrimaryKey` annotation on a field that has support for the data type.
+* Use the `@ID` annoation on a `long` or `int` field that is not named `id` to get the same functionality.   
 I made these `protected` for the future, but the fields can be of any access modifier, the library doesn't care as it can find it.  
 Next we need a default no-args constructor. This can also be any access-modifier. 
 ```java
