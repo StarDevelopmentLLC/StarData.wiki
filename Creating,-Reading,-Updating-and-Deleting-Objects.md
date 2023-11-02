@@ -81,3 +81,6 @@ Person person = database.get(Person.class, "id", 1).get(0);
 database.delete(person);
 ```
 For the sake of this tutorial, I didn't actually run this, but I know it works. 
+
+## Next Steps
+There are a few more topics to cover for this library, `TypeHandler`s, `ObjectCodec`s and `Foreign Keys`. You can take a look at those wiki pages. I do recommend the `TypeHandler` and `ObjectCodec` ones before you get into `Foreign Keys`. 
