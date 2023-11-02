@@ -65,7 +65,7 @@ super(Position.class, "varchar(1000)", (column, object) -> {
 ```
 ## Registering the TypeHandler with the Database. 
 Unlike with Codecs, we don't have to specify to use it for each of the fields as it will do it automatically as long as it is registered.  
-We must run the following code before we register any tables with the databases.  
+We must run this code before we call the `setup` method in the registry class, or if after we called the setup method, we need to add this before any new tables are registered to a database that requires this typehandler.  
 ```java
 registry.addTypeHandler(new PositionTypeHandler());
 ```
