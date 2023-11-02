@@ -92,6 +92,20 @@ We are going to add it to the address fields in both the `Store` and `Person` cl
 @ForeignKey(Address.class)
 private Address address;
 ```
-Note: The both use the `@Order` annotation, but I am ommitting it here for clarity. 
+Note: The both use the `@Order` annotation, but I am ommitting it here for clarity.  
+In our code to generate the data, all we need to do is create the address and assign it to the appropriate classes.  
+For this, I just added constructor parameters and just having it generate from there.  
+So the Person generation now becomes two lines, one to generate the gender and the other we can just call the `database.save(...)` method while creating a new instances as our later stuff grabs it from the database.  
+The Store generation we can do in one line:  
+```java
+for (int i = 0; i < 10; i++) {
+    Gender gender = randomGender();
+    database.save(new Person(randomFirstName(gender), randomLastName(), gender, randomAddress(), randomAge(), randomWeight(), randomHeight(), randomPosition()));
+}
 
-WIP - MORE SOON 
+for (int i = 0; i < 3; i++) {
+    database.save(new Store(randomFirstName(randomGender()) + " " + randomStoreType(), randomAddress()));
+}
+```
+And we do not need any logic when we load the data, so we can just completely remove the two loops that check for the address, and we don't even need to manually load the addresses since we don't need them.  
+The code related to transactions didn't change, but we can handle that later.  
