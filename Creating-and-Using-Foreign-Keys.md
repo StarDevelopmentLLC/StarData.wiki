@@ -109,3 +109,14 @@ for (int i = 0; i < 3; i++) {
 ```
 And we do not need any logic when we load the data, so we can just completely remove the two loops that check for the address, and we don't even need to manually load the addresses since we don't need them.  
 The code related to transactions didn't change, but we can handle that later.  
+If we take a look that the `people` table, we can see that we have a constraint now  
+![](https://gyazo.com/f051fe539cbb6b6ed245148ebe659797.png)  
+A similar one exists on our `stores` table as well.  
+![](https://gyazo.com/3340633e5e8e83a75419de1a289427dc.png)  
+
+If we take a look at the table in phpMyAdmin and browse it, we can see an `address` column in both, and it has the id for the address itself, phpMyAdmin also allows you to click on this id and see the entry in that table, this is one of the reasons I am using phpMyAdmin for this as it can do stuff like this, which allows to show and explain demonstrations a little easier, while still working on the actual database. Your milage may vary depending on the tool you use.  
+If we also take a look at the Designer table under the database, we can see the relationship between these tables.  
+![](https://gyazo.com/38b7f2607cf3a58f0242bdab02cdbcbe.png)  
+Hopefully this helps to explain what this does for the data.  
+For both the `Stores and `People` table, this creates a Many-To-One relationship between Stores/People and the Addresses table. This means that Many People/Stores can have the same address, and one address can link to many people. In the context of the `Addresses` table, the relationship is called-One to-Many. 
+It is also possible to create a One-To-One relationship, however to prevent circular loading (At least until I can fix this), you must use an id field directly in the other class.  
