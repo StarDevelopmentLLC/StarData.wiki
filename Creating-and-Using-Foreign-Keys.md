@@ -79,3 +79,5 @@ The code in the link provided is strictly the code to manage the data itself and
 The Person and the Store class both have a field named `addressid` and this is set when the setAddress method is called, or in the case of the store, when it is passed into the constructor. This code does work as intended. 
 [Clunk old method](https://gist.github.com/Firestar311/91b7a623ca0bc76dbb2afd0b6c8cad5f)  
 Thanks the the most recent feature, there is a much better way of handling this type of stuff, the `Foreign Key` feature!
+
+MORE COMING (WIP)
