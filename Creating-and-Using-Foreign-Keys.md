@@ -80,4 +80,18 @@ The Person and the Store class both have a field named `addressid` and this is s
 [Clunk old method](https://gist.github.com/Firestar311/91b7a623ca0bc76dbb2afd0b6c8cad5f)  
 Thanks the the most recent feature, there is a much better way of handling this type of stuff, the `Foreign Key` feature!
 
-MORE COMING (WIP)
+## Foreign Key Basics
+There are only two additional annotations that you will use with foreign keys, `@ForeignKey` and `ForeignKeyStorage`. There are some other annotations as well, but they provide for more readability and you can do everything needed with the two mentioned annotations. We will cover these extra ones later.  
+
+### @ForeignKey
+This annotation is used on the field of the child class that you want to create a link to a parent class. This field should be either the same type as the Primary Key of the parent class, or of the parent class type itself. The library will translate this into the primary key type in the actual database.  
+This annotation has one required parameter, `Class<?> value()`. The `value` name means that you don't have to provide the name of the option if you are just using it alone. This is the class of the parent table. The reason that it is being used here is to allow storing just the ID, but it also makes it easier to find the table itself as I don't have to do two loops, one for the tables and one for the columns, having this means I only need the table loop and check against the class. This is much faster, and I did benchmark this and this was a good option. There are two more options in this annotation, but we will be covering those later. Lets start using this annotation.  
+
+We are going to add it to the address fields in both the `Store` and `Person` classes and remove the `addressid` field from both and any references to it. We can also remove the `@Ignored` annotation from these as well. This means that now, we need to make sure that the `Address` table is registered first, and we do that by calling the `registerClass` method for the address before both the store and person classes. These two don't matter for each other though. Both classes use the following code: 
+```java
+@ForeignKey(Address.class)
+private Address address;
+```
+Note: The both use the `@Order` annotation, but I am ommitting it here for clarity. 
+
+WIP - MORE SOON 
